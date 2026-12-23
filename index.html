@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>متجر زينة | أنصومبل 2 بياس تصميم تركي</title>
+  <meta name="description" content="أنصومبل 2 بياس تصميم تركي بجودة عالية مضمونة 100%، مريح وغير مسبب للحساسية، السعر 210 درهم، الدفع عند الاستلام." />
+  <meta property="og:title" content="أنصومبل 2 بياس تصميم تركي | 210 درهم" />
+  <meta property="og:description" content="جودة عالية مضمونة 100% - مريح وغير مسبب للحساسية - الدفع عند الاستلام" />
+  <meta property="og:type" content="product" />
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1724362732808643');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt=""
+    src="https://www.facebook.com/tr?id=1724362732808643&ev=PageView&noscript=1" /></noscript>
+  <!-- End Meta Pixel Code -->
+
+  <script src="./colors_map.js"></script>
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --card: #ffffff;
+      --ink: #2a2420;
+      --muted: #6e645c;
+      --accent: #8b5e3c;
+      --accent-dark: #6a3d37;
+      --line: #e7ded4;
+      --green: #25d366;
+      --green-dark: #128c7e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+      line-height: 1.7;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; }
+    header {
+      background: linear-gradient(135deg, #3a2a22, #7a5138);
+      color: #fff;
+      padding: 18px 16px;
+      text-align: center;
+    }
+    header .brand { font-size: 14px; letter-spacing: 1px; opacity: .85; }
+    header h1 { margin: 6px 0 2px; font-size: 24px; font-weight: 800; }
+    header p { margin: 0; font-size: 14px; opacity: .92; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 12px; }
+    .badge {
+      background: rgba(255,255,255,.16);
+      border: 1px solid rgba(255,255,255,.32);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+      margin-top: 16px;
+      box-shadow: 0 4px 18px rgba(60,40,25,.05);
+    }
+    .price-row { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .price { font-size: 34px; font-weight: 900; color: var(--accent-dark); }
+    .price small { font-size: 15px; font-weight: 600; color: var(--muted); }
+    .cod { background: #eaf7ee; color: #167a3c; border: 1px solid #b8e3c6; border-radius: 10px; padding: 6px 12px; font-size: 13px; font-weight: 700; }
+    h2 { font-size: 18px; margin: 0 0 12px; color: var(--ink); }
+    .gallery { display: grid; gap: 10px; }
+    .gallery img {
+      width: 100%;
+      display: block;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: #f3ece5;
+      object-fit: contain;
+      transition: opacity .18s ease;
+    }
+    .gallery .thumbs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
+    .gallery .thumbs img {
+      width: 76px; height: 96px; object-fit: cover; cursor: pointer; flex: 0 0 auto; border-radius: 8px;
+    }
+    .gallery .thumbs img.active { border: 3px solid var(--accent-dark); }
+    .swatches { display: flex; flex-wrap: wrap; gap: 10px; }
+    .swatch {
+      display: inline-flex; align-items: center; gap: 7px;
+      border: 2px solid var(--line); background: #fff;
+      border-radius: 999px; padding: 7px 14px;
+      font-size: 14px; font-weight: 700; cursor: pointer; color: var(--ink);
+      transition: transform .12s ease, border-color .12s ease;
+    }
+    .swatch:active { transform: scale(.97); }
+    .swatch .dot { width: 18px; height: 18px; border-radius: 50%; border: 1px solid rgba(0,0,0,.2); }
+    .swatch.active { border-color: var(--accent-dark); background: #f9f1ea; box-shadow: 0 0 0 3px rgba(139,94,60,.14); }
+    .sizes { display: flex; flex-wrap: wrap; gap: 8px; }
+    .size-btn {
+      min-width: 56px; padding: 10px 14px;
+      border: 2px solid var(--line); border-radius: 10px;
+      background: #fff; font-weight: 800; font-size: 15px;
+      cursor: pointer; color: var(--ink);
+    }
+    .size-btn.active { background: var(--accent-dark); color: #fff; border-color: var(--accent-dark); }
+    .hint { font-size: 12px; color: var(--muted); margin-top: 8px; }
+    ul.features { margin: 0; padding-right: 20px; }
+    ul.features li { margin-bottom: 6px; }
+    form label { display: block; font-size: 14px; font-weight: 700; margin: 12px 0 5px; }
+    form input {
+      width: 100%; padding: 12px 14px; font-size: 16px;
+      border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink);
+    }
+    form input:focus { outline: 2px solid rgba(139,94,60,.35); border-color: var(--accent); }
+    .selection-summary {
+      display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px;
+    }
+    .chip { background: #f4ece4; border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; font-size: 13px; }
+    .chip strong { color: var(--accent-dark); }
+    .submit {
+      margin-top: 18px; width: 100%;
+      background: var(--green); color: #06351a;
+      border: 0; border-radius: 12px; padding: 16px;
+      font-size: 18px; font-weight: 900; cursor: pointer;
+      box-shadow: 0 6px 16px rgba(37,211,102,.28);
+    }
+    .submit:active { transform: translateY(1px); }
+    .foot { text-align: center; color: var(--muted); font-size: 12px; margin-top: 20px; }
+    .error { color: #c0392b; font-size: 13px; margin-top: 8px; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">متجر زينة</div>
+    <h1>أنصومبل 2 بياس تصميم تركي</h1>
+    <p>أناقة وراحة في كل الفصول</p>
+    <div class="badges">
+      <span class="badge">✅ جودة مضمونة 100%</span>
+      <span class="badge">🚚 توصيل لجميع المدن</span>
+      <span class="badge">💵 الدفع عند الاستلام</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <div class="price-row">
+        <div class="price">210 <small>درهم</small></div>
+        <div class="cod">الدفع عند الاستلام (Cash on Delivery)</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>اختر اللون</h2>
+      <div class="swatches" id="colorButtons" role="group" aria-label="اختيار اللون"></div>
+      <div class="hint" id="colorHint"></div>
+      <div class="gallery" style="margin-top:14px">
+        <img id="mainImage" src="" alt="أنصومبل 2 بياس تصميم تركي" />
+        <div class="thumbs" id="thumbs"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>اختر القياس</h2>
+      <div class="sizes" id="sizeButtons" role="group" aria-label="اختيار القياس"></div>
+      <div class="hint">ملاحظة القياس: المقاس المرجعي للمورد هو Standard عند الحاجة; في حال الشك اختاري المقاس المعتاد أو تواصلي معنا لتأكيد المقاس قبل الإرسال.</div>
+    </section>
+
+    <section class="card">
+      <h2>مواصفات المنتج</h2>
+      <ul class="features">
+        <li>أنصومبل 2 بياس تصميم تركي عصري.</li>
+        <li>جودة عالية مضمونة 100%.</li>
+        <li>مريح وغير مسبب للحساسية.</li>
+        <li>مخدوم بأجود أنواع الخيوط (مستورد).</li>
+        <li>مناسب لجميع الفصول.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>إتمام الطلب — الدفع عند الاستلام</h2>
+      <form id="orderForm" novalidate>
+        <label for="customerName">الاسم الكامل *</label>
+        <input id="customerName" name="name" type="text" required placeholder="مثال: نوال الفاسي" autocomplete="name" />
+
+        <label for="customerPhone">رقم الهاتف *</label>
+        <input id="customerPhone" name="phone" type="tel" required placeholder="06XXXXXXXX" autocomplete="tel" />
+
+        <label for="customerCity">المدينة / العنوان *</label>
+        <input id="customerCity" name="city" type="text" required placeholder="اسم المدينة والحي أو العنوان" autocomplete="address-level2" />
+
+        <div class="selection-summary">
+          <span class="chip">اللون: <strong id="summaryColor">-</strong></span>
+          <span class="chip">القياس: <strong id="summarySize">-</strong></span>
+          <span class="chip">السعر: <strong>210 درهم</strong></span>
+        </div>
+        <input type="hidden" id="selectedColor" name="color" />
+        <input type="hidden" id="selectedSize" name="size" />
+        <div class="error" id="formError" aria-live="polite"></div>
+        <button class="submit" type="submit">🛒 اضغطي هنا لتأكيد طلبك عبر واتساب</button>
+      </form>
+      <div class="foot">سيتم فتح واتساب برسالة جاهزة تحتوي على تفاصيل طلبك، والدفع عند الاستلام عند التوصيل.</div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var MAP = window.COLORS_MAP || { default: "Brown", colors: {} };
+      var COLORS = Object.keys(MAP.colors || {});
+      var SIZES = ["S", "M", "L", "XL", "XXL"];
+      var HEX = {
+        Brown: "#6A3D37", Grey: "#A6A7AB", Beige: "#C0BCB8",
+        Olive: "#565946", Pink: "#C2757B", Black: "#141C22", White: "#FFFFFF"
+      };
+      var AR = {
+        Brown: "بني", Grey: "رمادي", Beige: "بيج", Olive: "زيتي",
+        Pink: "وردي", Black: "أسود", White: "أبيض (صورة المواصفات)"
+      };
+      var PIXEL_ID = "1724362732808643";
+      var PRODUCT = "أنصومبل 2 بياس تصميم تركي";
+      var PRICE = 210;
+      var WHATSAPP = "212639213483";
+
+      var state = {
+        color: MAP.default && MAP.colors[MAP.default] ? MAP.default : COLORS[0],
+        size: "M",
+        mainIndex: 0,
+        viewContentSent: false,
+        initiateCheckoutSent: false
+      };
+
+      var colorButtons = document.getElementById("colorButtons");
+      var thumbs = document.getElementById("thumbs");
+      var mainImage = document.getElementById("mainImage");
+      var sizeButtons = document.getElementById("sizeButtons");
+      var colorHint = document.getElementById("colorHint");
+      var summaryColor = document.getElementById("summaryColor");
+      var summarySize = document.getElementById("summarySize");
+      var selectedColor = document.getElementById("selectedColor");
+      var selectedSize = document.getElementById("selectedSize");
+      var form = document.getElementById("orderForm");
+      var formError = document.getElementById("formError");
+
+      function track(event, params, eventID) {
+        if (typeof window.fbq === "function") {
+          if (eventID) window.fbq("track", event, params, { eventID: eventID });
+          else window.fbq("track", event, params);
+        }
+      }
+
+      function renderColors() {
+        colorButtons.innerHTML = "";
+        COLORS.forEach(function (color) {
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "swatch" + (color === state.color ? " active" : "");
+          btn.setAttribute("data-color", color);
+          btn.setAttribute("aria-pressed", color === state.color ? "true" : "false");
+          var dot = document.createElement("span");
+          dot.className = "dot";
+          dot.style.background = HEX[color] || "#999";
+          btn.appendChild(dot);
+          btn.appendChild(document.createTextNode((AR[color] || color) + " (" + color + ")"));
+          btn.addEventListener("click", function () { selectColor(color); });
+          colorButtons.appendChild(btn);
+        });
+      }
+
+      function filesFor(color) {
+        return (MAP.colors && MAP.colors[color]) || [];
+      }
+
+      function selectColor(color) {
+        state.color = color;
+        state.mainIndex = 0;
+        renderColors();
+        renderGallery();
+        renderSummary();
+      }
+
+      function renderGallery() {
+        var files = filesFor(state.color);
+        thumbs.innerHTML = "";
+        if (!files.length) {
+          mainImage.removeAttribute("src");
+          colorHint.textContent = "";
+          return;
+        }
+        mainImage.src = "./images/" + encodeURIComponent(files[state.mainIndex]);
+        mainImage.alt = PRODUCT + " - " + (AR[state.color] || state.color);
+        colorHint.textContent = "اللون المختار: " + (AR[state.color] || state.color) + " — " + files.length + " صورة";
+        files.forEach(function (f, i) {
+          var t = document.createElement("img");
+          t.src = "./images/" + encodeURIComponent(f);
+          t.alt = f;
+          t.className = i === state.mainIndex ? "active" : "";
+          t.addEventListener("click", function () {
+            state.mainIndex = i;
+            renderGallery();
+          });
+          thumbs.appendChild(t);
+        });
+      }
+
+      function renderSizes() {
+        sizeButtons.innerHTML = "";
+        SIZES.forEach(function (s) {
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "size-btn" + (s === state.size ? " active" : "");
+          btn.textContent = s;
+          btn.setAttribute("aria-pressed", s === state.size ? "true" : "false");
+          btn.addEventListener("click", function () {
+            state.size = s;
+            renderSizes();
+            renderSummary();
+            fireInitiateCheckout();
+          });
+          sizeButtons.appendChild(btn);
+        });
+      }
+
+      function renderSummary() {
+        summaryColor.textContent = (AR[state.color] || state.color) + " (" + state.color + ")";
+        summarySize.textContent = state.size;
+        selectedColor.value = state.color;
+        selectedSize.value = state.size;
+      }
+
+      function fireViewContent() {
+        if (state.viewContentSent) return;
+        state.viewContentSent = true;
+        track("ViewContent", {
+          content_name: PRODUCT,
+          content_type: "product",
+          content_ids: ["ansamble-2-pias-turki"],
+          value: PRICE,
+          currency: "MAD"
+        });
+      }
+
+      function fireInitiateCheckout() {
+        if (state.initiateCheckoutSent) return;
+        state.initiateCheckoutSent = true;
+        track("InitiateCheckout", {
+          content_name: PRODUCT,
+          content_type: "product",
+          content_ids: ["ansamble-2-pias-turki"],
+          value: PRICE,
+          currency: "MAD",
+          num_items: 1
+        });
+      }
+
+      function firePurchaseOnce(orderKey) {
+        var storageKey = "ziina_purchase_" + orderKey;
+        try {
+          if (sessionStorage.getItem(storageKey) === "1") return false;
+          sessionStorage.setItem(storageKey, "1");
+        } catch (e) { /* sessionStorage unavailable */ }
+        track("Purchase", {
+          content_name: PRODUCT,
+          content_type: "product",
+          content_ids: ["ansamble-2-pias-turki"],
+          value: PRICE,
+          currency: "MAD",
+          num_items: 1,
+          order_id: orderKey
+        }, "purchase-" + orderKey);
+        return true;
+      }
+
+      function hashString(s) {
+        var h = 0, i;
+        for (i = 0; i < s.length; i++) {
+          h = ((h << 5) - h + s.charCodeAt(i)) | 0;
+        }
+        return Math.abs(h).toString(36);
+      }
+
+      form.addEventListener("input", fireInitiateCheckout);
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        formError.textContent = "";
+        fireInitiateCheckout();
+        var name = document.getElementById("customerName").value.trim();
+        var phone = document.getElementById("customerPhone").value.trim();
+        var city = document.getElementById("customerCity").value.trim();
+        if (!name || !phone || !city) {
+          formError.textContent = "يرجى ملء الاسم ورقم الهاتف والمدينة قبل تأكيد الطلب.";
+          return;
+        }
+        var colorLabel = (AR[state.color] || state.color) + " (" + state.color + ")";
+        var message = [
+          "مرحباً، أرغب في تأكيد الطلب:",
+          "المنتج: " + PRODUCT,
+          "السعر: " + PRICE + " درهم",
+          "اللون: " + colorLabel,
+          "القياس: " + state.size,
+          "الاسم: " + name,
+          "الهاتف: " + phone,
+          "المدينة/العنوان: " + city,
+          "طريقة الدفع: الدفع عند الاستلام"
+        ].join("\n");
+
+        var orderKey = hashString(name + "|" + phone + "|" + city + "|" + state.color + "|" + state.size);
+        firePurchaseOnce(orderKey);
+
+        var url = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(message);
+        window.open(url, "_blank", "noopener,noreferrer");
+      });
+
+      renderColors();
+      renderGallery();
+      renderSizes();
+      renderSummary();
+      fireViewContent();
+    })();
+  </script>
+</body>
+</html>

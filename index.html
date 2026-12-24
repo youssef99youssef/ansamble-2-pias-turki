@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>متجر زينة | أنصومبل 2 بياس تصميم تركي</title>
-  <meta name="description" content="أنصومبل 2 بياس تصميم تركي بجودة عالية مضمونة 100%، مريح وغير مسبب للحساسية، السعر 210 درهم، الدفع عند الاستلام." />
-  <meta property="og:title" content="أنصومبل 2 بياس تصميم تركي | 210 درهم" />
-  <meta property="og:description" content="جودة عالية مضمونة 100% - مريح وغير مسبب للحساسية - الدفع عند الاستلام" />
+  <meta name="description" content="أنصومبل 2 بياس تصميم تركي بجودة عالية مضمونة 100%، مريح وغير مسبب للحساسية، السعر 300 درهم، التوصيل مجاني، الدفع عند الاستلام." />
+  <meta property="og:title" content="أنصومبل 2 بياس تصميم تركي | 300 درهم" />
+  <meta property="og:description" content="جودة عالية مضمونة 100% - مريح وغير مسبب للحساسية - التوصيل مجاني - الدفع عند الاستلام" />
   <meta property="og:type" content="product" />
 
   <!-- Meta Pixel Code -->
@@ -145,7 +145,7 @@
     <p>أناقة وراحة في كل الفصول</p>
     <div class="badges">
       <span class="badge">✅ جودة مضمونة 100%</span>
-      <span class="badge">🚚 توصيل لجميع المدن</span>
+      <span class="badge">🚚 التوصيل مجاني لجميع المدن</span>
       <span class="badge">💵 الدفع عند الاستلام</span>
     </div>
   </header>
@@ -153,9 +153,10 @@
   <main class="wrap">
     <section class="card">
       <div class="price-row">
-        <div class="price">210 <small>درهم</small></div>
-        <div class="cod">الدفع عند الاستلام (Cash on Delivery)</div>
+        <div class="price">300 <small>درهم</small></div>
+        <div class="cod">التوصيل مجاني • الدفع عند الاستلام (Cash on Delivery)</div>
       </div>
+      <div class="hint">السعر 300 درهم شامل التوصيل إلى جميع المدن، والدفع عند الاستلام عند التوصيل.</div>
     </section>
 
     <section class="card">
@@ -186,7 +187,7 @@
     </section>
 
     <section class="card">
-      <h2>إتمام الطلب — الدفع عند الاستلام</h2>
+      <h2>إتمام الطلب — التوصيل مجاني والدفع عند الاستلام</h2>
       <form id="orderForm" novalidate>
         <label for="customerName">الاسم الكامل *</label>
         <input id="customerName" name="name" type="text" required placeholder="مثال: نوال الفاسي" autocomplete="name" />
@@ -200,14 +201,15 @@
         <div class="selection-summary">
           <span class="chip">اللون: <strong id="summaryColor">-</strong></span>
           <span class="chip">القياس: <strong id="summarySize">-</strong></span>
-          <span class="chip">السعر: <strong>210 درهم</strong></span>
+          <span class="chip">السعر: <strong>300 درهم</strong></span>
+          <span class="chip">التوصيل: <strong>مجاني (شامل التوصيل)</strong></span>
         </div>
         <input type="hidden" id="selectedColor" name="color" />
         <input type="hidden" id="selectedSize" name="size" />
         <div class="error" id="formError" aria-live="polite"></div>
         <button class="submit" type="submit">🛒 اضغطي هنا لتأكيد طلبك عبر واتساب</button>
       </form>
-      <div class="foot">سيتم فتح واتساب برسالة جاهزة تحتوي على تفاصيل طلبك، والدفع عند الاستلام عند التوصيل.</div>
+      <div class="foot">سيتم فتح واتساب برسالة جاهزة تحتوي على تفاصيل طلبك. التوصيل مجاني لجميع المدن، والدفع عند الاستلام عند التوصيل.</div>
     </section>
   </main>
 
@@ -226,7 +228,7 @@
       };
       var PIXEL_ID = "1724362732808643";
       var PRODUCT = "أنصومبل 2 بياس تصميم تركي";
-      var PRICE = 210;
+      var PRICE = 300;
       var WHATSAPP = "212639213483";
 
       var state = {
@@ -402,12 +404,13 @@
         var message = [
           "مرحباً، أرغب في تأكيد الطلب:",
           "المنتج: " + PRODUCT,
-          "السعر: " + PRICE + " درهم",
+          "السعر: " + PRICE + " درهم (شامل التوصيل)",
           "اللون: " + colorLabel,
           "القياس: " + state.size,
           "الاسم: " + name,
           "الهاتف: " + phone,
           "المدينة/العنوان: " + city,
+          "التوصيل: مجاني لجميع المدن",
           "طريقة الدفع: الدفع عند الاستلام"
         ].join("\n");
 
